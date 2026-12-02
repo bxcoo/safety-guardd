@@ -1,0 +1,11 @@
+{
+  "name": "safety-guard",
+  "owner": { "name": "safety-guard maintainers" },
+  "plugins": [
+    {
+      "name": "safety-guard",
+      "source": "./",
+      "description": "Blocks destructive shell commands, remote-script piping, secret-file access and file exfiltration; /guard lists what was blocked."
+    }
+  ]
+}

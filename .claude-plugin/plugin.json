@@ -1,0 +1,7 @@
+{
+  "name": "safety-guard",
+  "version": "0.1.0",
+  "description": "Blocks destructive shell commands, remote-script piping, secret-file access and file exfiltration; /guard lists what was blocked.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
